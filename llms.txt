@@ -2,7 +2,7 @@
 
 > Komplett svensk och engelsk databas med samtliga 61 verifierade fuskkoder (61/61 D-Pad-pilkoder – 100 %), exakta upplåsningskrav och 46 fasta kassaskåps- och dörrkoder till Grand Theft Auto VI (GTA 6) på PlayStation 5 (PS5) och Xbox Series X|S.
 
-GTA 6 Fuskkoder Sverige (https://gta6hacks.se/ och https://gta6hacks.se/en.html) samlar samtliga 61 fusk och utmaningar för enspelarläget i Grand Theft Auto VI (10 Player, 11 Combat, 21 Spawn Vehicle, 3 Environment och 16 Screen Filters – alla 61/61 med verifierade pilkoder) samt 46 fasta kassaskåps- och dörrkoder i Story Mode.
+GTA 6 Fuskkoder Sverige (https://gta6hacks.se/ och https://gta6hacks.se/en.html) samlar samtliga 61 fusk och utmaningar för enspelarläget i Grand Theft Auto VI (10 Player, 11 Combat, 21 Spawn Vehicle, 3 Environment och 16 Screen Filters – alla 61/61 med verifierade pilkoder, testade på Patch 1.003 / Title Update 930.087.001 i december 2026) samt 46 fasta kassaskåps- och dörrkoder i Story Mode.
 
 ## Hur man slår in fusk i GTA 6 (PS5 & Xbox Series X|S)
 1. **Klara huvudberättelsen & utmaningen:** Du måste klara alla 91 huvuduppdrag i Story Mode samt fuskets specifika utmaning för att låsa upp det under *Progress → Cheats*. Spelet accepterar inte pilkoden förrän fuskets utmaning är avklarad.
@@ -26,7 +26,7 @@ GTA 6 Fuskkoder Sverige (https://gta6hacks.se/ och https://gta6hacks.se/en.html)
 - **Donovan Banks & Co. (Chapter 3 – Yasmani's Jewelry Jobs):** `0104` *(Ametisthalsband – glöm ej inledande nolla)*
 - **La Perle Garage (Boobies laptop / Auntie's Place – Chapter 3):** `92665` *(Garagedörrens keypad – Vanessas rosa Pfister Growler)*
 - **Black Eagle Warehouse (Balsero, Vice City – Kontorsdörr):** `789987` *(6-siffrig keypad-dörr)*
-- **Black Eagle Warehouse (Balsero, Vice City – Kassaskåp):** `031462` *(Unikt vapen: Black Eagle Import Kalinga .50 Pistol)*
+- **Black Eagle Warehouse (Balsero, Vice City – Kassaskåp):** `031462` *(Unikt vapen: Black Eagle Import Kalinga .50 Pistol + gömt M306 TMR-gevär bakom lådorna)*
 - **Leonida Carrier Warehouse (Balsero, Vice City – Bakkontor):** `9256` *(Kassaskåp via takluckan)*
 - **Marbelle Hotel (Södra Crosstown, Vice City – Silent Hill Easter Egg):** `955214` *(6-siffrigt kassaskåp på bottenvåningen)*
 - **Janjak's Garage (San4San Weed Garage – La Perle, Vice City):** `4444` *(Kontanter, rosa Declasse Gin Tulip & unikt gevär San4San KZ-59)*
@@ -57,7 +57,7 @@ GTA 6 Fuskkoder Sverige (https://gta6hacks.se/ och https://gta6hacks.se/en.html)
 - **Belpoint Shipwreck / Room 115 (Leonida Keys):** `4242` *(Fast kassaskåp – kontanter & värdesaker)*
 - **Stormy's (Vice City):** `7869` *(Bakrumskassaskåp – kontanter & byte)*
 - **Slum House (Vice City):** `9790` *(Kassaskåp – kontanter & värdesaker)*
-- **Vanliga butiksrån & Chapter 3+ kassaskåp:** Slumpade koder varje gång – använd **L3 + R3 (Focus Mode)** för att lysa upp gömda lappar, hota personal/vakter eller använd **Sticky Bomb** (utlöser larm).
+- **Vanliga butiksrån, pantbanker & juvelerare i öppen värld (t.ex. Blanc & Giroux, Covgari, Roval, Fast Cash):** Slumpade koder per sparfil/rån – använd **L3 + R3 (Focus Mode)** för att lysa upp gömda lappar, hota personal/vakter eller använd **Sticky Bomb** (utlöser larm).
 
 ## Alla 61 Verifierade D-Pad-pilkoder i GTA 6 (61/61 – 100 %)
 

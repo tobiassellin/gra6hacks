@@ -805,7 +805,7 @@ const SAFE_CODES_SEARCH_DATA = [
   {
     title: "Safe Code: Black Eagle Warehouse (Unique Kalinga .50 Pistol)",
     category: "Safe Code",
-    description: "6-digit combination for the office safe inside Black Eagle Warehouse (after door keypad 789987). Rewards the unique Black Eagle Import Kalinga .50 pistol.",
+    description: "6-digit combination for the office safe inside Black Eagle Warehouse (after door keypad 789987). Rewards the unique Black Eagle Import Kalinga .50 pistol (check behind the warehouse crates for the hidden M306 TMR rifle too).",
     verified: true,
     ps5: "0, 3, 1, 4, 6, 2",
     xbox: "0, 3, 1, 4, 6, 2",

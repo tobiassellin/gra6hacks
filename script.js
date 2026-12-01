@@ -805,7 +805,7 @@ const SAFE_CODES_SEARCH_DATA = [
   {
     title: "Kassaskåpskod: Black Eagle Warehouse (Unik Kalinga .50 Pistol)",
     category: "Kassaskåp",
-    description: "Sexsiffrig kassaskåpskod inne på bakkontoret i Black Eagle Warehouse (efter dörrkod 789987). Innehåller den unika pistolen Black Eagle Import Kalinga .50.",
+    description: "Sexsiffrig kassaskåpskod inne på bakkontoret i Black Eagle Warehouse (efter dörrkod 789987). Innehåller den unika pistolen Black Eagle Import Kalinga .50 (bakom lådorna i lagret finns även geväret M306 TMR).",
     verified: true,
     ps5: "0, 3, 1, 4, 6, 2",
     xbox: "0, 3, 1, 4, 6, 2",
