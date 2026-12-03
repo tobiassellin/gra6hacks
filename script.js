@@ -1051,33 +1051,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   updateFavFilterLabel();
 
-  const AMAZON_INFEED_OFFERS = [
-    {
-      title: "PlayStation 5 DualSense Trådlös Handkontroll",
-      desc: "Perfekt för GTA 6 i Vice City – känn varje krock, explosion och gaspådrag med haptisk feedback.",
-      cta: "Se pris på Amazon.se →",
-      img: "https://m.media-amazon.com/images/I/61wKe+YH9BL._AC_SL300_.jpg",
-      alt: "PlayStation 5 DualSense trådlös handkontroll på Amazon.se",
-      url: "https://www.amazon.se/s?k=PS5+DualSense+handkontroll&tag=gta6hacks-21"
-    },
-    {
-      title: "Trådlöst Gaming-Headset för PS5 & Xbox Series X|S",
-      desc: "Upplev 3D-ljudet på gatorna i Leonida med kristallklart ljud och bekväm passform för långa pass.",
-      cta: "Kolla utbud på Amazon.se →",
-      img: "https://m.media-amazon.com/images/I/71Gc7gSd2tL._AC_SL300_.jpg",
-      alt: "Trådlöst gaming-headset för PS5 och Xbox Series X|S på Amazon.se",
-      url: "https://www.amazon.se/s?k=gaming+headset+ps5+xbox&tag=gta6hacks-21"
-    },
-    {
-      title: "Snabb M.2 NVMe SSD med kylfläns (1 TB / 2 TB) till PS5",
-      desc: "Frigör lagringsutrymme och få blixtsnabba laddningstider i Grand Theft Auto VI.",
-      cta: "Jämför SSD på Amazon.se →",
-      img: "https://m.media-amazon.com/images/I/71HdPilz0CL._AC_SL300_.jpg",
-      alt: "Snabb M.2 NVMe SSD med kylfläns till PS5 på Amazon.se",
-      url: "https://www.amazon.se/s?k=ps5+ssd+m2+heatsink&tag=gta6hacks-21"
-    }
-  ];
-
   function buildCodeSequence(codeValue, isPhoneMeta = false) {
     const seqContainer = document.createElement("div");
     seqContainer.className = "code-sequence";
@@ -1218,74 +1191,6 @@ document.addEventListener("DOMContentLoaded", () => {
     return card;
   }
 
-  function createInFeedAdCard(slotIndex) {
-    const adWrap = document.createElement("div");
-    adWrap.className = "infeed-ad-card";
-    adWrap.setAttribute("role", "complementary");
-    adWrap.setAttribute("aria-label", `Annons ${slotIndex}`);
-
-    const ins = document.createElement("ins");
-    ins.className = "adsbygoogle";
-    ins.style.display = "block";
-    ins.dataset.adFormat = "fluid";
-    ins.dataset.adLayoutKey = "-fb+5w+4e-db+86";
-    ins.dataset.adClient = "ca-pub-3461073406787574";
-    ins.dataset.adSlot = "5444765227";
-
-    const offer = AMAZON_INFEED_OFFERS[(slotIndex - 1) % AMAZON_INFEED_OFFERS.length];
-    const fallbackLink = document.createElement("a");
-    fallbackLink.href = offer.url;
-    fallbackLink.target = "_blank";
-    fallbackLink.rel = "sponsored nofollow noopener";
-    fallbackLink.className = "amazon-fallback amazon-infeed-card";
-
-    const thumb = document.createElement("img");
-    thumb.src = offer.img;
-    thumb.alt = offer.alt;
-    thumb.width = 96;
-    thumb.height = 88;
-    thumb.loading = "lazy";
-    thumb.className = "amazon-thumb";
-
-    const copyWrap = document.createElement("div");
-    copyWrap.className = "amazon-banner-copy";
-
-    const badge = document.createElement("span");
-    badge.className = "amazon-badge";
-    badge.textContent = "Annons · Amazon.se";
-
-    const title = document.createElement("strong");
-    title.className = "amazon-banner-title";
-    title.textContent = offer.title;
-
-    const desc = document.createElement("span");
-    desc.className = "amazon-banner-sub";
-    desc.textContent = offer.desc;
-
-    const cta = document.createElement("span");
-    cta.className = "amazon-cta";
-    cta.textContent = offer.cta;
-
-    copyWrap.append(badge, title, desc);
-    fallbackLink.append(thumb, copyWrap, cta);
-
-    adWrap.append(ins, fallbackLink);
-    return adWrap;
-  }
-
-  function initInFeedAds() {
-    const uninitializedAds = gridEl.querySelectorAll(
-      "ins.adsbygoogle:not([data-adsbygoogle-status])"
-    );
-    uninitializedAds.forEach(() => {
-      try {
-        (window.adsbygoogle = window.adsbygoogle || []).push({});
-      } catch (_err) {
-        // Ignorera om AdSense-skriptet blockeras av annonsblockerare
-      }
-    });
-  }
-
   function renderCheats() {
     const query = state.search.trim().toLowerCase();
     const isSafesCategory = state.category === "Kassaskap";
@@ -1391,19 +1296,11 @@ document.addEventListener("DOMContentLoaded", () => {
         : `Visar ${filtered.length} träffar`;
 
     const fragment = document.createDocumentFragment();
-    let adCount = 0;
-
-    filtered.forEach((cheat, index) => {
+    filtered.forEach((cheat) => {
       fragment.appendChild(createCheatCard(cheat, state.platform));
-
-      if (ENABLE_INFEED_ADS && (index + 1) % 4 === 0) {
-        adCount += 1;
-        fragment.appendChild(createInFeedAdCard(adCount));
-      }
     });
 
     gridEl.appendChild(fragment);
-    initInFeedAds();
   }
 
   function setActiveButton(container, clickedBtn) {
