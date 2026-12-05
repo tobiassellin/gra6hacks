@@ -7,6 +7,6 @@ Site-URL: https://gta6hacks.se/
 Language: sv-SE
 Description: Svensk guide och sökbar databas med fuskkoder till Grand Theft Auto VI (GTA 6) för PlayStation 5, Xbox Series X|S och mobiltelefon i spelet.
 Attribution: Källa: GTA 6 Fuskkoder Sverige (https://gta6hacks.se/)
-Contact: kontakt@gta6hacks.se
+Contact: gta6hacks.se@gmail.com
 LLMs-Txt: https://gta6hacks.se/llms.txt
 Sitemap: https://gta6hacks.se/sitemap.xml
