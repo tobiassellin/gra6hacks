@@ -1,8 +1,8 @@
 # GTA 6 Fuskkoder Sverige (gta6hacks.se)
 
-> Komplett svensk och engelsk databas med samtliga 61 verifierade fuskkoder (61/61 D-Pad-pilkoder – 100 %), exakta upplåsningskrav och 46 fasta kassaskåps- och dörrkoder till Grand Theft Auto VI (GTA 6) på PlayStation 5 (PS5) och Xbox Series X|S.
+> Komplett svensk och engelsk databas med samtliga 61 verifierade fuskkoder (61/61 D-Pad-pilkoder – 100 %), exakta upplåsningskrav och 47 fasta kassaskåps- och dörrkoder till Grand Theft Auto VI (GTA 6) på PlayStation 5 (PS5) och Xbox Series X|S.
 
-GTA 6 Fuskkoder Sverige (https://gta6hacks.se/ och https://gta6hacks.se/en.html) samlar samtliga 61 fusk och utmaningar för enspelarläget i Grand Theft Auto VI (10 Player, 11 Combat, 21 Spawn Vehicle, 3 Environment och 16 Screen Filters – alla 61/61 med verifierade pilkoder, testade på Patch 1.003 / Title Update 930.087.001 i december 2026) samt 46 fasta kassaskåps- och dörrkoder i Story Mode.
+GTA 6 Fuskkoder Sverige (https://gta6hacks.se/ och https://gta6hacks.se/en.html) samlar samtliga 61 fusk och utmaningar för enspelarläget i Grand Theft Auto VI (10 Player, 11 Combat, 21 Spawn Vehicle, 3 Environment och 16 Screen Filters – alla 61/61 med verifierade pilkoder, testade på Patch 1.003.001 / 1.0.3.1 i december 2026) samt 47 fasta kassaskåps- och dörrkoder i Story Mode.
 
 ## Hur man slår in fusk i GTA 6 (PS5 & Xbox Series X|S)
 1. **Klara huvudberättelsen & utmaningen:** Du måste klara alla 91 huvuduppdrag i Story Mode samt fuskets specifika utmaning för att låsa upp det under *Progress → Cheats*. Spelet accepterar inte pilkoden förrän fuskets utmaning är avklarad.
@@ -10,7 +10,7 @@ GTA 6 Fuskkoder Sverige (https://gta6hacks.se/ och https://gta6hacks.se/en.html)
 3. **Aktivera fuskmenyn:** **Håll inne L1 och tryck på R1** (PS5) eller **håll inne LB och tryck på RB** (Xbox Series X|S).
 4. **Slå in pilkoden:** Mata in fuskets riktningssekvens på styrkorset (Upp, Ner, Vänster, Höger).
 
-## Kassaskåpskoder & Dörrkoder i GTA 6 Story Mode (46 st verifierade)
+## Kassaskåpskoder & Dörrkoder i GTA 6 Story Mode (47 st verifierade)
 - **Brooks Boatworks (Port Gellhorn – Chapter 2):** `6823` *(Nordöstra Port Gellhorn – väggkartan i kontoret på övervåningen loggar även alla 3 koder)*
 - **La Cascara Motel (Port Gellhorn – Chapter 2):** `6969` *(Illegal Operation)*
 - **Kingpin Bowling (Port Gellhorn – Chapter 2):** `0300` *(Illegal Operation)*
@@ -57,6 +57,7 @@ GTA 6 Fuskkoder Sverige (https://gta6hacks.se/ och https://gta6hacks.se/en.html)
 - **Belpoint Shipwreck / Room 115 (Leonida Keys):** `4242` *(Fast kassaskåp – kontanter & värdesaker)*
 - **Stormy's (Vice City):** `7869` *(Bakrumskassaskåp – kontanter & byte)*
 - **Slum House (Vice City):** `9790` *(Kassaskåp – kontanter & värdesaker)*
+- **Frogswater Farmhouse Garage (Frogswater, väster om Ambrosia):** `120113` *(6-siffrig garagekod – ledtråd i flykttunnel norr om Leonida State Prison, låser upp bepansrade muskelbilen Classique Emancipator Stallion)*
 - **Vanliga butiksrån, pantbanker & juvelerare i öppen värld (t.ex. Blanc & Giroux, Covgari, Roval, Fast Cash):** Slumpade koder per sparfil/rån – använd **L3 + R3 (Focus Mode)** för att lysa upp gömda lappar, hota personal/vakter eller använd **Sticky Bomb** (utlöser larm).
 
 ## Alla 61 Verifierade D-Pad-pilkoder i GTA 6 (61/61 – 100 %)
@@ -135,8 +136,8 @@ GTA 6 Fuskkoder Sverige (https://gta6hacks.se/ och https://gta6hacks.se/en.html)
 ## Viktiga länkar & guider (Svenska & Engelska)
 - [GTA 6 Fuskkoder (Svenska)](https://gta6hacks.se/)
 - [GTA 6 Cheat Codes (English)](https://gta6hacks.se/en.html)
-- [Alla 46 Kassaskåpskoder & Dörrkoder i GTA 6 (SV)](https://gta6hacks.se/kassaskapskoder.html)
-- [All 46 GTA 6 Safe & Door Codes Checklist (EN)](https://gta6hacks.se/safe-codes.html)
+- [Alla 47 Kassaskåpskoder & Dörrkoder i GTA 6 (SV)](https://gta6hacks.se/kassaskapskoder.html)
+- [All 47 GTA 6 Safe & Door Codes Checklist (EN)](https://gta6hacks.se/safe-codes.html)
 - [Alla 21 Fordonsfusk i GTA 6 – Tank, Flygplan & Bilar (SV)](https://gta6hacks.se/fordonsfusk.html)
 - [All 21 GTA 6 Vehicle Spawn Cheats (EN)](https://gta6hacks.se/vehicle-cheats.html)
 - [Alla Hemliga Vapen & Unika Gratisbilar i GTA 6 (SV)](https://gta6hacks.se/hemliga-vapen-och-bilar.html)

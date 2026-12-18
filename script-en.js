@@ -990,6 +990,15 @@ const SAFE_CODES_SEARCH_DATA = [
     ps5: "9, 7, 9, 0",
     xbox: "9, 7, 9, 0",
     phone: "Vice City · Slum House (Safe)"
+  },
+  {
+    title: "Garage Code: Frogswater Garage – Classique Emancipator Stallion",
+    category: "Story Code",
+    description: "6-digit keypad code for the wooden farmhouse garage in Frogswater (west of Ambrosia). Clue is printed on a business card beside a dead prisoner at the end of a hidden escape tunnel inside a shed north of Leonida State Prison. Rewards the bullet-resistant Classique Emancipator Stallion muscle car.",
+    verified: true,
+    ps5: "1, 2, 0, 1, 1, 3",
+    xbox: "1, 2, 0, 1, 1, 3",
+    phone: "Frogswater (West of Ambrosia) · Armored Emancipator Stallion"
   }
 ];
 

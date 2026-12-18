@@ -990,6 +990,15 @@ const SAFE_CODES_SEARCH_DATA = [
     ps5: "9, 7, 9, 0",
     xbox: "9, 7, 9, 0",
     phone: "Vice City · Slum House (Kassaskåp)"
+  },
+  {
+    title: "Garagedörr-kod: Frogswater Garage – Classique Emancipator Stallion",
+    category: "Story-kod",
+    description: "Sexsiffrig keypad-kod till trägaraget vid bondgården i Frogswater (väster om Ambrosia). Ledtråden hittas på ett visitkort bredvid en död fånge i en gömd flykttunnel i ett skjul norr om Leonida State Prison. Belöning: den sällsynta, skott- och krocktåliga muskelbilen Classique Emancipator Stallion.",
+    verified: true,
+    ps5: "1, 2, 0, 1, 1, 3",
+    xbox: "1, 2, 0, 1, 1, 3",
+    phone: "Frogswater (väster om Ambrosia) · Bepansrad Emancipator Stallion"
   }
 ];
 
