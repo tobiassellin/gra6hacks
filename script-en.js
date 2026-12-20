@@ -965,13 +965,13 @@ const SAFE_CODES_SEARCH_DATA = [
     phone: "Bonanza (Lummox County) · Illegal Gang Operation"
   },
   {
-    title: "Safe Code: Belpoint Shipwreck / Room 115 (Leonida Keys)",
+    title: "Safe Code: Belpoint Shipwreck (Capsized Yacht – Leonida Keys)",
     category: "Safe Code",
-    description: "Fixed 4-digit combination for the locked safe at Belpoint Shipwreck / Room 115 in the Leonida Keys. Rewards cash and valuables.",
+    description: "6-digit wall safe combination aboard the capsized/stranded yacht at Belpoint Shipwreck in the Leonida Keys. Rewards cash and the rare B&G Ark Royal Ashore luxury watch.",
     verified: true,
-    ps5: "4, 2, 4, 2",
-    xbox: "4, 2, 4, 2",
-    phone: "Leonida Keys · Belpoint Shipwreck / Room 115"
+    ps5: "7, 3, 1, 9, 9, 7",
+    xbox: "7, 3, 1, 9, 9, 7",
+    phone: "Leonida Keys · Belpoint Shipwreck (B&G Ark Royal Ashore)"
   },
   {
     title: "Safe Code: Stormy's (Backroom Safe – Vice City)",
@@ -999,6 +999,33 @@ const SAFE_CODES_SEARCH_DATA = [
     ps5: "1, 2, 0, 1, 1, 3",
     xbox: "1, 2, 0, 1, 1, 3",
     phone: "Frogswater (West of Ambrosia) · Armored Emancipator Stallion"
+  },
+  {
+    title: "Door Code: Evergreen Cabin – Lake Tallaloko (Four Horsemen)",
+    category: "Story Code",
+    description: "Fixed keypad code for the upstairs secret ritual room at Evergreen Cabin on the west shore of Lake Tallaloko. Prerequisites: Complete Chapter 2, then read and photograph both Marcus Fielding's email (Popper's Convenience Store, Watson Bay) and Zanda Burg's email (underwater BURG facility). Rewards the unique Tallaloko Knife and ~$67,200 in valuables.",
+    verified: true,
+    ps5: "7, 3, 0, 4",
+    xbox: "7, 3, 0, 4",
+    phone: "Lake Tallaloko · Tallaloko Knife & ~$67,200 Loot"
+  },
+  {
+    title: "Door Code: Presidential Bunker Door – Sharktooth Island",
+    category: "Story Code",
+    description: "6-digit keypad code (President Russo's birth date) to unlock the secret underground bunker door on Sharktooth Island during the President Russo's Bunkers Strangers & Freaks quest (started via José Bermúndez's apartment).",
+    verified: true,
+    ps5: "0, 1, 0, 3, 1, 7",
+    xbox: "0, 1, 0, 3, 1, 7",
+    phone: "Sharktooth Island · President Russo's Bunkers"
+  },
+  {
+    title: "Safe Code: Presidential Bunker Safe – Russo's 1922 Pistol",
+    category: "Safe Code",
+    description: "Fixed 4-digit code for the safe inside the underground bunker on Sharktooth Island (after entering door code 010317). Rewards the unique Russo's 1922 Pistol.",
+    verified: true,
+    ps5: "2, 9, 7, 5",
+    xbox: "2, 9, 7, 5",
+    phone: "Sharktooth Island · Unique Weapon (Russo's 1922 Pistol)"
   }
 ];
 

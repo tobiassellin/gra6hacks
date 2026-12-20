@@ -965,13 +965,13 @@ const SAFE_CODES_SEARCH_DATA = [
     phone: "Bonanza (Lummox County) · Illegal Gang Operation"
   },
   {
-    title: "Kassaskåpskod: Belpoint Shipwreck / Room 115 (Leonida Keys)",
+    title: "Kassaskåpskod: Belpoint Shipwreck (Strandad yacht – Leonida Keys)",
     category: "Kassaskåp",
-    description: "Fast fyrsiffrig kassaskåpskod till det låsta kassaskåpet vid Belpoint Shipwreck / Room 115 i Leonida Keys. Belöning: kontanter och värdesaker.",
+    description: "Sexsiffrig kassaskåpskod till väggkassaskåpet ombord på den kapsejsade/strandade yachten vid Belpoint Shipwreck i Leonida Keys. Belöning: kontanter och den sällsynta lyxklockan B&G Ark Royal Ashore.",
     verified: true,
-    ps5: "4, 2, 4, 2",
-    xbox: "4, 2, 4, 2",
-    phone: "Leonida Keys · Belpoint Shipwreck / Room 115"
+    ps5: "7, 3, 1, 9, 9, 7",
+    xbox: "7, 3, 1, 9, 9, 7",
+    phone: "Leonida Keys · Belpoint Shipwreck (B&G Ark Royal Ashore)"
   },
   {
     title: "Kassaskåpskod: Stormy's (Bakkontor – Vice City)",
@@ -999,6 +999,33 @@ const SAFE_CODES_SEARCH_DATA = [
     ps5: "1, 2, 0, 1, 1, 3",
     xbox: "1, 2, 0, 1, 1, 3",
     phone: "Frogswater (väster om Ambrosia) · Bepansrad Emancipator Stallion"
+  },
+  {
+    title: "Dörrkod: Evergreen Cabin – Lake Tallaloko (Four Horsemen)",
+    category: "Story-kod",
+    description: "Fast keypad-kod till övervåningens hemliga ritualrum i Evergreen Cabin på västra stranden av Lake Tallaloko. Krav: Klara Chapter 2 samt läs och fotografera Marcus Fieldings mejl (Popper's Convenience Store, Watson Bay) och Zanda Burgs mejl (undervattensanläggningen BURG). Belöning: unika Tallaloko Knife och värdesaker värda ca $67 200.",
+    verified: true,
+    ps5: "7, 3, 0, 4",
+    xbox: "7, 3, 0, 4",
+    phone: "Lake Tallaloko · Tallaloko Knife & ~$67 200 byte"
+  },
+  {
+    title: "Dörrkod: Presidential Bunker Door – Sharktooth Island",
+    category: "Story-kod",
+    description: "Sexsiffrig keypad-kod (president Russos födelsedatum) som öppnar den hemliga bunkerdörren på Sharktooth Island under Strangers & Freaks-uppdraget President Russo's Bunkers (låses upp via José Bermúndez lägenhet).",
+    verified: true,
+    ps5: "0, 1, 0, 3, 1, 7",
+    xbox: "0, 1, 0, 3, 1, 7",
+    phone: "Sharktooth Island · President Russo's Bunkers"
+  },
+  {
+    title: "Kassaskåpskod: Presidential Bunker Safe – Russo's 1922 Pistol",
+    category: "Kassaskåp",
+    description: "Fast fyrsiffrig kod till kassaskåpet inne i den underjordiska bunkern på Sharktooth Island (efter bunkerdörrkod 010317). Belöning: den unika pistolen Russo's 1922 Pistol.",
+    verified: true,
+    ps5: "2, 9, 7, 5",
+    xbox: "2, 9, 7, 5",
+    phone: "Sharktooth Island · Unikt vapen (Russo's 1922 Pistol)"
   }
 ];
 
