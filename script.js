@@ -1026,6 +1026,33 @@ const SAFE_CODES_SEARCH_DATA = [
     ps5: "2, 9, 7, 5",
     xbox: "2, 9, 7, 5",
     phone: "Sharktooth Island · Unikt vapen (Russo's 1922 Pistol)"
+  },
+  {
+    title: "Bunkerlucka: Big Pine IAA Black Site (President Russo's Bunkers)",
+    category: "Story-kod",
+    description: "Sexsiffrig keypad-kod till den dolda metalluckan i skogen väst/sydväst om Big Pine (norra Mariana County / nordvästra Grassrivers). Knappsatsen sitter fastskruvad på en tallstam bredvid luckan. Ledtråden 'OBSESS' står på baksidan av fotot i Sharktooth Islands kassaskåp (2975). Belöning: gratis stridsvagn Hauners Ridgway och geväret Cold War 556.",
+    verified: true,
+    ps5: "0, 8, 5, 3, 5, 5",
+    xbox: "0, 8, 5, 3, 5, 5",
+    phone: "Big Pine (Grassrivers) · Hauners Ridgway & Cold War 556"
+  },
+  {
+    title: "Kassaskåpskod: Big Day Motel, Rum 115 (Norra Ambrosia)",
+    category: "Kassaskåp",
+    description: "Fast fyrsiffrig kassaskåpskod i det olåsta rum 115 på Big Day Motel precis norr om Ambrosia längs US-35. Koden mumlas av mannen i badkaret (slå på undertexter). Belöning: kontanter och samlarkort i skåpet samt automatpistolen Stoner K17 MCD på nattduksbordet.",
+    verified: true,
+    ps5: "4, 2, 4, 2",
+    xbox: "4, 2, 4, 2",
+    phone: "Big Day Motel (Ambrosia) · Stoner K17 MCD & samlarkort"
+  },
+  {
+    title: "Garagekod: Southside Storage – '95 Grotti 1010 Cheetah (MISSBAR!)",
+    category: "Story-kod",
+    description: "Fyrsiffrig keypad-kod till det kostnadsfria personliga garaget Southside Storage på södra udden av Salton (Vice City). Krav (MISSBAR!): Efter uppdraget Dealer's Choice i Chapter 3, öppna Snapmatic-inlägget från @1010 och läs kommentarerna för att starta spåraren, fotografera alla 5 muraler i Vice City och knappa in 1010 på garageporten. Belöning: eget garage + unik '95 Grotti 1010 Cheetah.",
+    verified: true,
+    ps5: "1, 0, 1, 0",
+    xbox: "1, 0, 1, 0",
+    phone: "Salton, Vice City · 5 muraler → '95 Grotti 1010 Cheetah"
   }
 ];
 

@@ -1026,6 +1026,33 @@ const SAFE_CODES_SEARCH_DATA = [
     ps5: "2, 9, 7, 5",
     xbox: "2, 9, 7, 5",
     phone: "Sharktooth Island · Unique Weapon (Russo's 1922 Pistol)"
+  },
+  {
+    title: "Bunker Hatch: Big Pine IAA Black Site (President Russo's Bunkers)",
+    category: "Story Code",
+    description: "6-digit keypad code for the hidden ground hatch in the woods west/southwest of Big Pine (North Mariana County / northwest Grassrivers). The keypad is bolted to a pine tree right beside the hatch. Derived from 'OBSESS' on the back of the Sharktooth Island safe photo (2975). Rewards the free respawning Hauners Ridgway tank and the Cold War 556 assault rifle.",
+    verified: true,
+    ps5: "0, 8, 5, 3, 5, 5",
+    xbox: "0, 8, 5, 3, 5, 5",
+    phone: "Big Pine (Grassrivers) · Hauners Ridgway & Cold War 556"
+  },
+  {
+    title: "Safe Code: Big Day Motel, Room 115 (North of Ambrosia)",
+    category: "Safe Code",
+    description: "Fixed 4-digit safe code inside unlocked Room 115 at the Big Day Motel just north of Ambrosia off US-35. An NPC in the bathtub mumbles the combination (turn on subtitles). Rewards cash and a collectible card inside the safe, plus the unique full-auto Stoner K17 MCD pistol on the nightstand.",
+    verified: true,
+    ps5: "4, 2, 4, 2",
+    xbox: "4, 2, 4, 2",
+    phone: "Big Day Motel (Ambrosia) · Stoner K17 MCD & Card"
+  },
+  {
+    title: "Garage Code: Southside Storage – '95 Grotti 1010 Cheetah (MISSABLE!)",
+    category: "Story Code",
+    description: "4-digit shutter keypad code for the free Southside Storage personal garage at the southern tip of Salton (Vice City). Prerequisite (MISSABLE!): Right after Chapter 3's Dealer's Choice, open the @1010 Snapmatic collab post comments to start the tracker, photograph all 5 murals across Vice City, then enter 1010. Rewards a free garage + custom '95 Grotti 1010 Cheetah.",
+    verified: true,
+    ps5: "1, 0, 1, 0",
+    xbox: "1, 0, 1, 0",
+    phone: "Salton, Vice City · 5 Murals → '95 Grotti 1010 Cheetah"
   }
 ];
 
