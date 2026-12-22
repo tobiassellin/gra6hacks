@@ -1053,6 +1053,24 @@ const SAFE_CODES_SEARCH_DATA = [
     ps5: "1, 0, 1, 0",
     xbox: "1, 0, 1, 0",
     phone: "Salton, Vice City · 5 Murals → '95 Grotti 1010 Cheetah"
+  },
+  {
+    title: "Door Code: Project Rumba – Time-Loop & Brainwasher 1922 Pistol",
+    category: "Story Code",
+    description: "6-digit keypad code to the right of the reception desk in the past timeline during the secret Project Rumba follow-up at Big Pine IAA Black Site (after President Russo's Bunkers). Derived from surviving beds 09, 06, and 07. Follow-up PC login: President → Russo → 0612. Rewards permanent Max Focus boost, Brainwasher 1922 pistol, and Brainwash tattoo.",
+    verified: true,
+    ps5: "0, 9, 0, 6, 0, 7",
+    xbox: "0, 9, 0, 6, 0, 7",
+    phone: "Big Pine IAA Black Site · Project Rumba (Brainwasher 1922)"
+  },
+  {
+    title: "Door Code: No Flusher HQ – Ocean Beach (Andrew Node's Truffade Thrax)",
+    category: "Story Code",
+    description: "7-digit keypad code for the secret No Flusher warehouse in western Ocean Beach (printed on the back of the note beside the keypad). Prerequisite: Scan 10 of 15 blue toilet/utility tags across Vice Beach & Ocean Beach with the WAiNK It app (Chapter 3). Reveals Andrew Node's Starfish Island mansion where you can steal his custom Truffade Thrax ($70,000 to register).",
+    verified: true,
+    ps5: "8, 5, 5, 4, 0, 1, 3",
+    xbox: "8, 5, 5, 4, 0, 1, 3",
+    phone: "Ocean Beach · 10 WAiNK Tags → Truffade Thrax"
   }
 ];
 

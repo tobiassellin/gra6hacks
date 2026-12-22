@@ -1053,6 +1053,24 @@ const SAFE_CODES_SEARCH_DATA = [
     ps5: "1, 0, 1, 0",
     xbox: "1, 0, 1, 0",
     phone: "Salton, Vice City · 5 muraler → '95 Grotti 1010 Cheetah"
+  },
+  {
+    title: "Dörrkod: Project Rumba – Tidsloop & Brainwasher 1922 Pistol",
+    category: "Story-kod",
+    description: "Sexsiffrig keypad-kod till höger om receptionen i dåtidsversionen under det hemliga uppföljningsuppdraget Project Rumba i Big Pine IAA Black Site (efter President Russo's Bunkers). Ledtråd från sängarna 09, 06 och 07. Datorinloggning efteråt: President → Russo → 0612. Belöning: permanent Max Focus-boost, pistolen Brainwasher 1922 och Brainwash-tatuering.",
+    verified: true,
+    ps5: "0, 9, 0, 6, 0, 7",
+    xbox: "0, 9, 0, 6, 0, 7",
+    phone: "Big Pine IAA Black Site · Project Rumba (Brainwasher 1922)"
+  },
+  {
+    title: "Dörrkod: No Flusher HQ – Ocean Beach (Andrew Nodes Truffade Thrax)",
+    category: "Story-kod",
+    description: "Sjusiffrig keypad-kod till No Flushers hemliga lagerlokal i västra Ocean Beach (står på baksidan av lappen bredvid knappsatsen). Krav: Skanna 10 av 15 blå toalett-/gatutaggar med appen WAiNK It i Vice Beach / Ocean Beach (Chapter 3). Inne i lokalen avslöjas Andrew Nodes herrgård på Starfish Island med en custom Truffade Thrax (registrering: $70 000).",
+    verified: true,
+    ps5: "8, 5, 5, 4, 0, 1, 3",
+    xbox: "8, 5, 5, 4, 0, 1, 3",
+    phone: "Ocean Beach · 10 WAiNK-taggar → Truffade Thrax"
   }
 ];
 
